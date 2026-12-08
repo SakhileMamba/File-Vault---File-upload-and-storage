@@ -37,7 +37,6 @@ The Supabase stack and uploaded files remain on this computer in Docker-managed 
 * [Supabase JavaScript Auth](https://supabase.com/docs/reference/javascript/auth-signinwithpassword)
 * [Supabase Storage Uploads](https://supabase.com/docs/reference/javascript/storage-from-upload)
 * [Supabase Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security)
-* [CSE 310 Web Apps Module](https://byui-cse.github.io/cse310-course/modules/module_descriptions.html)
 
 # Future Work
 
