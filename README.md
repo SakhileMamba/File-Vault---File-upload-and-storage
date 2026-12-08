@@ -6,7 +6,16 @@ Run the app locally with Node.js 22.12 or later, Docker Desktop (or another Dock
 
 The project demonstrates a React app connected to local authentication, file storage, and a relational database.
 
-**Software Demo Video:** Add the public or unlisted YouTube URL after recording the required 4–5 minute app demonstration and code walkthrough.
+[Software Demo Video](https://www.loom.com/share/8cc4ecb178464ec482efd96ff10ef6a4)
+
+
+# Web Pages
+
+The app is a single-page React experience. The signed-out view lets a person sign in or create an email/password account. After authentication, the file library view loads the current user's file records. It supports file selection and drag-and-drop upload, searching, downloading, renaming, deleting, and signing out. The file list and summary update without a page reload after each action.
+
+# Development Environment
+
+The project uses Node.js, npm, Vite, React, and JavaScript. Supabase CLI runs the local Postgres database, Auth, Storage, and Studio in containers. The Supabase JavaScript client connects the browser app to the local services. CSS provides the basic responsive interface.
 
 ## Local Supabase setup
 
@@ -20,15 +29,7 @@ Local email confirmation is disabled so a new account can sign in immediately. T
 
 The Supabase stack and uploaded files remain on this computer in Docker-managed storage. This avoids cloud storage billing, but the app is available only while the local services are running and the files use local disk space. `npm run db:stop` stops the services without deleting the local database. `npm run db:migrate` applies pending migrations.
 
-## Web Pages
-
-The app is a single-page React experience. The signed-out view lets a person sign in or create an email/password account. After authentication, the file library view loads the current user's file records. It supports file selection and drag-and-drop upload, searching, downloading, renaming, deleting, and signing out. The file list and summary update without a page reload after each action.
-
-## Development Environment
-
-The project uses Visual Studio Code, Node.js, npm, Vite, React, and JavaScript. Supabase CLI runs the local Postgres database, Auth, Storage, and Studio in containers. The Supabase JavaScript client connects the browser app to the local services. CSS provides the basic responsive interface.
-
-## Useful Websites
+# Useful Websites
 
 * [React Documentation](https://react.dev/)
 * [Vite Guide](https://vite.dev/guide/)
@@ -38,9 +39,7 @@ The project uses Visual Studio Code, Node.js, npm, Vite, React, and JavaScript. 
 * [Supabase Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security)
 * [CSE 310 Web Apps Module](https://byui-cse.github.io/cse310-course/modules/module_descriptions.html)
 
-## Future Work
+# Future Work
 
-* Record and link the required 4–5 minute software demonstration and code walkthrough.
-* Publish the completed project to its own public GitHub repository for course submission.
 * Add a password reset flow and clearer upload progress for large files.
-* Consider adding folders or file type filters if the library grows.
+* Add folders or file type filters.
